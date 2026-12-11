@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>JOMAR STEM+ | Lector digital</title>
+
+    <link rel="stylesheet" href="visor.css">
+
+</head>
+
+<body>
+
+    <!-- ENCABEZADO DEL VISOR -->
+
+    <header class="barra-superior">
+
+        <a href="index.html" class="regresar">
+            ← Biblioteca
+        </a>
+
+        <div class="identidad">
+            <h1>JOMAR <span>STEM+</span></h1>
+            <p>Lector digital interactivo</p>
+        </div>
+
+        <div class="acciones">
+
+            <a id="descargar"
+               href="revistas/JOMAR-STEM-01.pdf"
+               download>
+                ⬇ Descargar
+            </a>
+
+            <button id="pantalla-completa">
+                ⛶ Pantalla completa
+            </button>
+
+        </div>
+
+    </header>
+
+    <!-- INFORMACION EDITORIAL -->
+
+    <section class="informacion">
+
+        <h2 id="titulo-revista">
+            JOMAR STEM+ | Edición N.º 01
+        </h2>
+
+        <p id="fecha-revista">
+            Marzo de 2025
+        </p>
+
+    </section>
+
+    <!-- AREA DE LECTURA -->
+
+    <main id="area-lectura">
+
+        <button id="anterior-lateral"
+                class="flecha-lateral"
+                aria-label="Página anterior">
+            ❮
+        </button>
+
+        <div id="contenedor-revista">
+
+            <div id="estado" role="status">
+                Cargando revista...
+            </div>
+
+            <div id="libro"></div>
+
+        </div>
+
+        <button id="siguiente-lateral"
+                class="flecha-lateral"
+                aria-label="Página siguiente">
+            ❯
+        </button>
+
+    </main>
+
+    <!-- CONTROLES INFERIORES -->
+
+    <footer class="barra-inferior">
+
+        <div class="controles">
+
+            <button id="primera"
+                    title="Primera página"
+                    aria-label="Primera página">
+                ⏮
+            </button>
+
+            <button id="anterior"
+                    title="Página anterior"
+                    aria-label="Página anterior">
+                ❮
+            </button>
+
+            <span id="contador-paginas"
+                  aria-live="polite">
+                Página 1
+            </span>
+
+            <button id="siguiente"
+                    title="Página siguiente"
+                    aria-label="Página siguiente">
+                ❯
+            </button>
+
+            <button id="ultima"
+                    title="Última página"
+                    aria-label="Última página">
+                ⏭
+            </button>
+
+            <span class="separador"></span>
+
+            <button id="zoom-menos"
+                    title="Reducir tamaño"
+                    aria-label="Reducir tamaño">
+                −
+            </button>
+
+            <span id="nivel-zoom">100%</span>
+
+            <button id="zoom-mas"
+                    title="Ampliar página"
+                    aria-label="Ampliar página">
+                +
+            </button>
+
+            <button id="restablecer"
+                    title="Restablecer tamaño">
+                Ajustar
+            </button>
+
+        </div>
+
+        <p class="credito">
+            Institución Educativa José Manuel Restrepo Vélez
+            · Envigado, Colombia
+        </p>
+
+    </footer>
+
+    <!-- BIBLIOTECAS DE LECTURA Y ANIMACION -->
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/page-flip@2.0.7/dist/js/page-flip.browser.js"></script>
+
+    <!-- PROGRAMACION DEL VISOR -->
+
+    <script src="visor.js"></script>
+
+</body>
+</html>
