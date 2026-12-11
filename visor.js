@@ -1,11 +1,19 @@
-
-// JOMAR STEM+
-// Lector digital interactivo
-
 const ediciones = {
     "01": {
         archivo: "revistas/JOMAR-STEM-01.pdf",
         fecha: "Marzo de 2025"
+    },
+    "02": {
+        archivo: "revistas/JOMAR-STEM-02.pdf",
+        fecha: "Mayo de 2025"
+    },
+    "03": {
+        archivo: "revistas/JOMAR-STEM-03.pdf",
+        fecha: "Octubre de 2025"
+    },
+    "04": {
+        archivo: "revistas/JOMAR-STEM-04.pdf",
+        fecha: "Enero de 2026"
     }
 };
 
