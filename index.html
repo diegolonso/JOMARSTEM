@@ -1,66 +1,186 @@
 
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
+
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
 
     <title>JOMAR STEM+ | Revista Digital</title>
 
-    <meta name="description" content="Revista de ciencia, tecnología, innovación y educación situada de la Institución Educativa José Manuel Restrepo Vélez.">
+    <meta name="description"
+          content="Revista de ciencia, tecnología, innovación y educación situada de la Institución Educativa José Manuel Restrepo Vélez.">
 
     <link rel="stylesheet" href="style.css">
+
+    <link rel="icon" type="image/png"
+          href="imagenes/favicon.png">
+
+    <style>
+
+        .identidad {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+        }
+
+        .identidad .escudo {
+            width: 75px;
+            height: auto;
+            object-fit: contain;
+            flex-shrink: 0;
+        }
+
+        .identidad h1 {
+            margin: 0;
+        }
+
+        .identidad p {
+            margin-top: 6px;
+        }
+
+        .encabezado nav {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 18px;
+        }
+
+        .encabezado nav .enlace-taller {
+            color: #50e0c9;
+            font-weight: bold;
+        }
+
+        .encabezado nav .enlace-taller:hover {
+            color: white;
+        }
+
+        @media (max-width: 768px) {
+
+            .encabezado {
+                flex-direction: column;
+                align-items: center;
+                gap: 20px;
+            }
+
+            .identidad .escudo {
+                width: 55px;
+            }
+
+            .identidad h1 {
+                font-size: 25px;
+            }
+
+            .identidad p {
+                font-size: 12px;
+            }
+
+            .encabezado nav {
+                gap: 12px;
+            }
+
+            .encabezado nav a {
+                font-size: 14px;
+            }
+
+        }
+
+    </style>
+
 </head>
 
 <body>
 
+    <!-- ENCABEZADO INSTITUCIONAL -->
+
     <header class="encabezado">
 
         <div class="identidad">
-            <h1>JOMAR <span>STEM+</span></h1>
-            <p>Institución Educativa José Manuel Restrepo Vélez</p>
+
+            <img src="imagenes/escudo-jomar.png"
+                 alt="Escudo institucional JOMAR"
+                 class="escudo">
+
+            <div>
+
+                <h1>JOMAR <span>STEM+</span></h1>
+
+                <p>
+                    Institución Educativa José Manuel Restrepo Vélez
+                </p>
+
+            </div>
+
         </div>
 
         <nav>
+
             <a href="#inicio">Inicio</a>
+
             <a href="#revistas">Revistas</a>
+
+            <a href="taller.html" class="enlace-taller">
+                Taller de Innovación JOMAR STEM+
+            </a>
+
             <a href="#proyectos">Proyectos STEM+</a>
+
             <a href="#nosotros">Nosotros</a>
+
         </nav>
 
     </header>
 
     <main>
 
+        <!-- SECCION PRINCIPAL -->
+
         <section id="inicio" class="hero">
 
             <p class="categoria">
+
                 CIENCIA · TECNOLOGÍA · INNOVACIÓN · EDUCACIÓN
+
             </p>
 
-            <h2>Transformamos el presente,<br>
+            <h2>
+
+                Transformamos el presente,<br>
                 diseñamos el futuro.
+
             </h2>
 
             <p>
+
                 Un espacio para compartir experiencias,
                 investigaciones y proyectos de educación situada
                 para la transformación institucional y del territorio.
+
             </p>
 
             <a class="boton" href="#revistas">
+
                 Explorar nuestras revistas
+
             </a>
 
         </section>
+
+        <!-- BIBLIOTECA DIGITAL -->
 
         <section id="revistas" class="biblioteca">
 
             <h2>Biblioteca digital</h2>
 
             <p>
+
                 Descubre nuestras publicaciones y experiencias
                 de innovación educativa.
+
             </p>
 
             <div class="coleccion">
@@ -76,20 +196,29 @@
 
                     <p><strong>Marzo de 2025</strong></p>
 
-                    <p>La revista de la transformación curricular.</p>
+                    <p>
+                        La revista de la transformación curricular.
+                    </p>
 
                     <p>
+
                         Fundamentos del enfoque STEM+,
                         metodologías activas, integración curricular
                         y experiencias de innovación pedagógica.
+
                     </p>
 
                     <a href="visor.html?edicion=01">
+
                         📖 Leer revista
+
                     </a>
 
-                    <a href="revistas/JOMAR-STEM-01.pdf" download>
+                    <a href="revistas/JOMAR-STEM-01.pdf"
+                       download>
+
                         ⬇ Descargar PDF
+
                     </a>
 
                 </article>
@@ -108,17 +237,24 @@
                     <p>Diseñando el cambio.</p>
 
                     <p>
+
                         Estrategias para la transformación curricular,
                         metodologías activas y planificación
                         de experiencias educativas desde el enfoque STEM+.
+
                     </p>
 
                     <a href="visor.html?edicion=02">
+
                         📖 Leer revista
+
                     </a>
 
-                    <a href="revistas/JOMAR-STEM-02.pdf" download>
+                    <a href="revistas/JOMAR-STEM-02.pdf"
+                       download>
+
                         ⬇ Descargar PDF
+
                     </a>
 
                 </article>
@@ -137,17 +273,24 @@
                     <p>El trabajo colaborativo.</p>
 
                     <p>
+
                         Comunidades Profesionales de Aprendizaje,
                         liderazgo docente y trabajo colaborativo
                         para la transformación institucional.
+
                     </p>
 
                     <a href="visor.html?edicion=03">
+
                         📖 Leer revista
+
                     </a>
 
-                    <a href="revistas/JOMAR-STEM-03.pdf" download>
+                    <a href="revistas/JOMAR-STEM-03.pdf"
+                       download>
+
                         ⬇ Descargar PDF
+
                     </a>
 
                 </article>
@@ -166,17 +309,24 @@
                     <p>Habilidades socioemocionales.</p>
 
                     <p>
+
                         Fundamentos, perspectivas y experiencias
                         pedagógicas para integrar la educación
                         socioemocional en el enfoque STEM+.
+
                     </p>
 
                     <a href="visor.html?edicion=04">
+
                         📖 Leer revista
+
                     </a>
 
-                    <a href="revistas/JOMAR-STEM-04.pdf" download>
+                    <a href="revistas/JOMAR-STEM-04.pdf"
+                       download>
+
                         ⬇ Descargar PDF
+
                     </a>
 
                 </article>
@@ -186,8 +336,11 @@
                 <article class="revista">
 
                     <div class="portada">
+
                         JOMAR STEM+
+
                         <strong>05</strong>
+
                     </div>
 
                     <h3>Edición N.º 5</h3>
@@ -195,8 +348,10 @@
                     <p><strong>Próximamente</strong></p>
 
                     <p>
+
                         Una nueva edición para seguir compartiendo
                         experiencias de innovación y transformación educativa.
+
                     </p>
 
                 </article>
@@ -205,64 +360,100 @@
 
         </section>
 
+        <!-- PROYECTOS STEM+ -->
+
         <section id="proyectos" class="proyectos">
 
             <h2>Territorio STEM+ Regenerativo</h2>
 
             <p>
+
                 Construimos conocimiento mediante la integración
                 de las ciencias, la tecnología, la ingeniería,
                 las matemáticas y otras áreas del saber.
+
             </p>
 
             <div class="lineas">
 
                 <article>
+
                     <h3>JOMAR Maker</h3>
-                    <p>Creatividad, prototipado y fabricación digital.</p>
+
+                    <p>
+                        Creatividad, prototipado y fabricación digital.
+                    </p>
+
                 </article>
 
                 <article>
+
                     <h3>Investigación escolar</h3>
-                    <p>Exploración científica y transformación del entorno.</p>
+
+                    <p>
+                        Exploración científica y transformación del entorno.
+                    </p>
+
                 </article>
 
                 <article>
+
                     <h3>Innovación pedagógica</h3>
-                    <p>Experiencias de aprendizaje activo e interdisciplinar.</p>
+
+                    <p>
+                        Experiencias de aprendizaje activo e interdisciplinar.
+                    </p>
+
                 </article>
 
                 <article>
+
                     <h3>Sostenibilidad</h3>
-                    <p>Educación ambiental y regeneración del territorio.</p>
+
+                    <p>
+                        Educación ambiental y regeneración del territorio.
+                    </p>
+
                 </article>
 
             </div>
 
         </section>
 
+        <!-- NOSOTROS -->
+
         <section id="nosotros" class="nosotros">
 
             <h2>Sobre nuestra revista</h2>
 
             <p>
+
                 JOMAR STEM+ es un espacio de divulgación
                 y comunicación de experiencias educativas,
                 proyectos de investigación e iniciativas de
                 innovación de nuestra comunidad escolar.
+
             </p>
 
             <p>
+
                 Buscamos fortalecer una cultura de creatividad,
                 colaboración, pensamiento crítico y compromiso
                 con la transformación del territorio.
+
             </p>
 
         </section>
 
     </main>
 
+    <!-- PIE DE PAGINA -->
+
     <footer>
+
+        <img src="imagenes/escudo-jomar.png"
+             alt="Escudo institucional"
+             style="width:70px; height:auto; margin-bottom:15px;">
 
         <h2>JOMAR STEM+</h2>
 
@@ -277,185 +468,9 @@
     </footer>
 
 </body>
+
 </html>
 
-
-        <div class="identidad">
-            <h1>JOMAR <span>STEM+</span></h1>
-            <p>Institución Educativa José Manuel Restrepo Vélez</p>
-        </div>
-
-        <nav>
-            <a href="#inicio">Inicio</a>
-            <a href="#revistas">Revistas</a>
-            <a href="#proyectos">Proyectos STEM+</a>
-            <a href="#nosotros">Nosotros</a>
-        </nav>
-
-    </header>
-
-    <main>
-
-        <section id="inicio" class="hero">
-
-            <p class="categoria">
-                CIENCIA · TECNOLOGÍA · INNOVACIÓN · EDUCACIÓN
-            </p>
-
-            <h2>Transformamos el presente,<br>
-                diseñamos el futuro.
-            </h2>
-
-            <p>
-                Un espacio para compartir experiencias,
-                investigaciones y proyectos de educación situada
-                para la transformación institucional y del territorio.
-            </p>
-
-            <a class="boton" href="#revistas">
-                Explorar nuestras revistas
-            </a>
-
-        </section>
-
-        <section id="revistas" class="biblioteca">
-
-            <h2>Biblioteca digital</h2>
-
-            <p>
-                Descubre nuestras publicaciones y experiencias
-                de innovación educativa.
-            </p>
-
-            <div class="coleccion">
-
-             
-<article class="revista">
-
-    <img src="imagenes/portada-01.jpg"
-         alt="Portada revista JOMAR STEM número 1">
-
-    <h3>Edición N.º 1</h3>
-
-    <p><strong>Marzo de 2025</strong></p>
-
-    <p>La revista de la transformación curricular.</p>
-
-    <p>
-        Fundamentos del enfoque STEM+,
-        metodologías activas, integración curricular
-        y experiencias de innovación pedagógica.
-    </p>
-
-    <a href="revistas/JOMAR-STEM-01.pdf"
-       target="_blank" rel="noopener">
-        📖 Leer revista
-    </a>
-
-    <a href="revistas/JOMAR-STEM-01.pdf"
-       download>
-        ⬇ Descargar PDF
-    </a>
-
-</article>
-
-
-                <article class="revista">
-                    <div class="portada">JOMAR STEM+<strong>02</strong></div>
-                    <h3>Edición N.º 2</h3>
-                    <p>Próximamente disponible</p>
-                </article>
-
-                <article class="revista">
-                    <div class="portada">JOMAR STEM+<strong>03</strong></div>
-                    <h3>Edición N.º 3</h3>
-                    <p>Próximamente disponible</p>
-                </article>
-
-                <article class="revista">
-                    <div class="portada">JOMAR STEM+<strong>04</strong></div>
-                    <h3>Edición N.º 4</h3>
-                    <p>Próximamente disponible</p>
-                </article>
-
-                <article class="revista">
-                    <div class="portada">JOMAR STEM+<strong>05</strong></div>
-                    <h3>Edición N.º 5</h3>
-                    <p>Próximamente disponible</p>
-                </article>
-
-            </div>
-
-        </section>
-
-        <section id="proyectos" class="proyectos">
-
-            <h2>Territorio STEM+ Regenerativo</h2>
-
-            <p>
-                Construimos conocimiento mediante la integración
-                de las ciencias, la tecnología, la ingeniería,
-                las matemáticas y otras áreas del saber.
-            </p>
-
-            <div class="lineas">
-
-                <article>
-                    <h3>JOMAR Maker</h3>
-                    <p>Creatividad, prototipado y fabricación digital.</p>
-                </article>
-
-                <article>
-                    <h3>Investigación escolar</h3>
-                    <p>Exploración científica y transformación del entorno.</p>
-                </article>
-
-                <article>
-                    <h3>Innovación pedagógica</h3>
-                    <p>Experiencias de aprendizaje activo e interdisciplinar.</p>
-                </article>
-
-                <article>
-                    <h3>Sostenibilidad</h3>
-                    <p>Educación ambiental y regeneración del territorio.</p>
-                </article>
-
-            </div>
-
-        </section>
-
-        <section id="nosotros" class="nosotros">
-
-            <h2>Sobre nuestra revista</h2>
-
-            <p>
-                JOMAR STEM+ es un espacio de divulgación
-                y comunicación de experiencias educativas,
-                proyectos de investigación e iniciativas de
-                innovación de nuestra comunidad escolar.
-            </p>
-
-            <p>
-                Buscamos fortalecer una cultura de creatividad,
-                colaboración, pensamiento crítico y compromiso
-                con la transformación del territorio.
-            </p>
-
-        </section>
-
-    </main>
-
-    <footer>
-
-        <h2>JOMAR STEM+</h2>
-
-        <p>Institución Educativa José Manuel Restrepo Vélez</p>
-
-        <p>Envigado, Antioquia, Colombia</p>
-
-        <p>Ciencia, educación e innovación para transformar.</p>
-
-        <p>© 2026 JOMAR STEM+</p>
 
     </footer>
 
