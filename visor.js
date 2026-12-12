@@ -17,13 +17,20 @@ const ediciones = {
     }
 };
 
+
 const parametros = new URLSearchParams(
     window.location.search
 );
 
-const numero = parametros.get("edicion") || "01";
+const numero = (
+    parametros.get("edicion") || "01"
+).trim().padStart(2, "0");
 
 const edicion = ediciones[numero];
+
+console.log("Edición solicitada:", numero);
+console.log("Datos de la edición:", edicion);
+
 
 let libro;
 let totalPaginas = 0;
