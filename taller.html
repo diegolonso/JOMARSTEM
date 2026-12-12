@@ -1,0 +1,701 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Taller de Innovación | JOMAR STEM+</title>
+
+    <link rel="icon" type="image/png"
+          href="imagenes/favicon.png">
+
+    <style>
+
+        :root {
+            --oscuro: #112737;
+            --turquesa: #50e0c9;
+            --fondo: #f1f5f9;
+            --blanco: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: var(--fondo);
+            color: var(--oscuro);
+            line-height: 1.6;
+        }
+
+        /* ENCABEZADO */
+
+        header {
+            background: var(--oscuro);
+            color: white;
+            padding: 20px 5%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .identidad {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .escudo {
+            width: 65px;
+            height: auto;
+        }
+
+        .identidad h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        .identidad span {
+            color: var(--turquesa);
+        }
+
+        .identidad p {
+            margin: 0;
+            font-size: 12px;
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: var(--turquesa);
+        }
+
+        /* PORTADA PRINCIPAL */
+
+        .hero {
+            background: linear-gradient(
+                135deg, #112737, #174c59
+            );
+            color: white;
+            padding: 100px 8%;
+            text-align: center;
+        }
+
+        .categoria {
+            color: var(--turquesa);
+            letter-spacing: 3px;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        .hero h2 {
+            font-size: clamp(32px, 6vw, 60px);
+            line-height: 1.15;
+            margin: 20px 0;
+        }
+
+        .hero h3 {
+            color: var(--turquesa);
+            font-size: 30px;
+            margin: 15px 0;
+        }
+
+        .hero p {
+            max-width: 800px;
+            margin: 20px auto;
+        }
+
+        .boton {
+            display: inline-block;
+            background: var(--turquesa);
+            color: var(--oscuro);
+            padding: 14px 25px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+
+        /* SECCIONES */
+
+        section {
+            padding: 60px 8%;
+            scroll-margin-top: 20px;
+        }
+
+        .titulo-seccion {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        .introduccion {
+            background: white;
+            text-align: center;
+        }
+
+        .introduccion p {
+            max-width: 950px;
+            margin: 20px auto;
+        }
+
+        /* TARJETAS DE INNOVACION */
+
+        .coleccion {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+            margin-top: 35px;
+        }
+
+        .tarjeta {
+            background: white;
+            border-radius: 14px;
+            padding: 30px;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.07);
+            border-top: 5px solid var(--turquesa);
+            transition: transform 0.25s;
+        }
+
+        .tarjeta:hover {
+            transform: translateY(-5px);
+        }
+
+        .icono {
+            font-size: 45px;
+        }
+
+        .tarjeta h3 {
+            font-size: 22px;
+            line-height: 1.3;
+        }
+
+        .tarjeta a {
+            color: #087c73;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        /* LINEAS DE TRABAJO */
+
+        .detalle {
+            background: white;
+            border-bottom: 1px solid #dce5ea;
+        }
+
+        .detalle h2 {
+            font-size: 30px;
+        }
+
+        .detalle li {
+            margin-bottom: 8px;
+        }
+
+        .etiqueta {
+            display: inline-block;
+            background: #d9f5ef;
+            color: #11665d;
+            padding: 5px 14px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        /* COMUNIDAD MAKER */
+
+        .comunidad {
+            background: var(--oscuro);
+            color: white;
+        }
+
+        .comunidad .tarjeta {
+            background: #1d3b4d;
+            color: white;
+        }
+
+        .comunidad .tarjeta h3 {
+            color: var(--turquesa);
+        }
+
+        /* PIE DE PAGINA */
+
+        footer {
+            background: #091c29;
+            color: white;
+            text-align: center;
+            padding: 45px 20px;
+        }
+
+        footer img {
+            width: 70px;
+        }
+
+        footer a {
+            color: var(--turquesa);
+            text-decoration: none;
+        }
+
+        @media (max-width: 768px) {
+
+            header {
+                justify-content: center;
+            }
+
+            nav {
+                justify-content: center;
+                gap: 12px;
+            }
+
+            .hero {
+                padding: 65px 6%;
+            }
+
+            section {
+                padding: 40px 6%;
+            }
+
+            .escudo {
+                width: 50px;
+            }
+
+            .coleccion {
+                grid-template-columns: 1fr;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+
+    <header>
+
+        <div class="identidad">
+
+            <img src="imagenes/escudo-jomar.png"
+                 class="escudo"
+                 alt="Escudo institucional JOMAR">
+
+            <div>
+                <h1>JOMAR <span>STEM+</span></h1>
+
+                <p>
+                    Institución Educativa José Manuel Restrepo Vélez
+                </p>
+            </div>
+
+        </div>
+
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="index.html#revistas">Revistas</a>
+            <a href="#lineas">Líneas de innovación</a>
+            <a href="#comunidad">Comunidad Maker</a>
+        </nav>
+
+    </header>
+
+    <!-- PORTADA -->
+
+    <section class="hero">
+
+        <p class="categoria">
+            TERRITORIO STEM+ REGENERATIVO
+        </p>
+
+        <h2>
+            Taller de Innovación<br>
+            JOMAR STEM+
+        </h2>
+
+        <h3>Laboratorio de Ideas</h3>
+
+        <p>
+            Imaginamos, diseñamos, construimos y transformamos.
+        </p>
+
+        <p>
+            Un espacio para convertir las ideas en soluciones,
+            fortalecer la creatividad y construir nuevas
+            posibilidades para nuestra comunidad educativa.
+        </p>
+
+        <a class="boton" href="#lineas">
+            Explorar nuestras líneas de innovación
+        </a>
+
+    </section>
+
+    <!-- PRESENTACION -->
+
+    <section class="introduccion">
+
+        <h2 class="titulo-seccion">
+            Un espacio para transformar el futuro
+        </h2>
+
+        <p>
+            El Taller de Innovación JOMAR STEM+ es un
+            escenario de aprendizaje, experimentación,
+            investigación y creación colaborativa, en el
+            que estudiantes y docentes integran diferentes
+            áreas del conocimiento para responder a los
+            desafíos de su entorno.
+        </p>
+
+        <p>
+            Promovemos la cultura Maker, las metodologías
+            activas, el pensamiento crítico, la creatividad
+            y la apropiación significativa de la tecnología
+            desde el enfoque Territorio STEM+ Regenerativo.
+        </p>
+
+    </section>
+
+    <!-- LINEAS DE INNOVACION -->
+
+    <section id="lineas">
+
+        <h2 class="titulo-seccion">
+            Nuestras líneas de innovación
+        </h2>
+
+        <p>
+            Seis caminos para explorar, aprender,
+            crear y transformar.
+        </p>
+
+        <div class="coleccion">
+
+            <article class="tarjeta">
+                <div class="icono">🧊</div>
+                <h3>Diseño e impresión 3D</h3>
+                <p>
+                    Modelado, prototipado y fabricación aditiva.
+                </p>
+                <a href="#impresion3d">Explorar línea →</a>
+            </article>
+
+            <article class="tarjeta">
+                <div class="icono">🤖</div>
+                <h3>Robótica y electrónica</h3>
+                <p>
+                    Automatización, sensores y sistemas inteligentes.
+                </p>
+                <a href="#robotica">Explorar línea →</a>
+            </article>
+
+            <article class="tarjeta">
+                <div class="icono">⚡</div>
+                <h3>Corte y grabado láser</h3>
+                <p>
+                    Diseño vectorial y fabricación digital.
+                </p>
+                <a href="#laser">Explorar línea →</a>
+            </article>
+
+            <article class="tarjeta">
+                <div class="icono">💡</div>
+                <h3>Innovación disruptiva</h3>
+                <p>
+                    Tecnologías emergentes, inteligencia artificial
+                    y soluciones transformadoras.
+                </p>
+                <a href="#disruptiva">Explorar línea →</a>
+            </article>
+
+            <article class="tarjeta">
+                <div class="icono">💻</div>
+                <h3>Programación y micro:bit</h3>
+                <p>
+                    Pensamiento computacional y creación
+                    de soluciones digitales.
+                </p>
+                <a href="#programacion">Explorar línea →</a>
+            </article>
+
+            <article class="tarjeta">
+                <div class="icono">🔬</div>
+                <h3>Investigación escolar</h3>
+                <p>
+                    Experimentación científica y transformación
+                    del territorio.
+                </p>
+                <a href="#investigacion">Explorar línea →</a>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- IMPRESION 3D -->
+
+    <section id="impresion3d" class="detalle">
+
+        <span class="etiqueta">FABRICACIÓN DIGITAL</span>
+
+        <h2>🧊 Diseño e impresión 3D</h2>
+
+        <p>
+            Transformamos ideas en objetos físicos mediante
+            el diseño tridimensional, la creatividad y el
+            prototipado.
+        </p>
+
+        <ul>
+            <li>Diseño y modelado tridimensional.</li>
+            <li>Fabricación de recursos didácticos.</li>
+            <li>Prototipado de soluciones escolares.</li>
+            <li>Formación docente en impresión 3D.</li>
+            <li>Diseño de productos y emprendimiento.</li>
+        </ul>
+
+    </section>
+
+    <!-- ROBOTICA -->
+
+    <section id="robotica" class="detalle">
+
+        <span class="etiqueta">INGENIERÍA Y TECNOLOGÍA</span>
+
+        <h2>🤖 Robótica y electrónica</h2>
+
+        <p>
+            Diseñamos sistemas tecnológicos que permiten
+            comprender y resolver problemas mediante la
+            integración de la electrónica, la programación
+            y la ingeniería.
+        </p>
+
+        <ul>
+            <li>Robótica educativa.</li>
+            <li>Sensores y actuadores.</li>
+            <li>Circuitos electrónicos.</li>
+            <li>Automatización de procesos.</li>
+            <li>Retos y competencias de robótica.</li>
+        </ul>
+
+    </section>
+
+    <!-- CORTE LASER -->
+
+    <section id="laser" class="detalle">
+
+        <span class="etiqueta">FABRICACIÓN DIGITAL</span>
+
+        <h2>⚡ Corte y grabado láser</h2>
+
+        <p>
+            Exploramos las posibilidades del diseño vectorial
+            y la fabricación digital para crear objetos,
+            estructuras y recursos educativos.
+        </p>
+
+        <ul>
+            <li>Diseño vectorial.</li>
+            <li>Corte de materiales compatibles.</li>
+            <li>Grabado y personalización.</li>
+            <li>Construcción de prototipos.</li>
+            <li>Seguridad en la fabricación digital.</li>
+        </ul>
+
+    </section>
+
+    <!-- INNOVACION DISRUPTIVA -->
+
+    <section id="disruptiva" class="detalle">
+
+        <span class="etiqueta">DISEÑO DE FUTUROS</span>
+
+        <h2>💡 Innovación disruptiva</h2>
+
+        <p>
+            Exploramos nuevas tecnologías, metodologías y
+            paradigmas que nos permiten cuestionar las
+            prácticas tradicionales y construir alternativas
+            para transformar la educación.
+        </p>
+
+        <ul>
+            <li>Inteligencia artificial aplicada a la educación.</li>
+            <li>Tecnologías emergentes.</li>
+            <li>Pensamiento creativo y diseño de futuros.</li>
+            <li>Realidad aumentada y realidad virtual.</li>
+            <li>Innovación pedagógica y transformación digital.</li>
+            <li>Desarrollo de aplicaciones educativas.</li>
+        </ul>
+
+    </section>
+
+    <!-- PROGRAMACION -->
+
+    <section id="programacion" class="detalle">
+
+        <span class="etiqueta">PENSAMIENTO COMPUTACIONAL</span>
+
+        <h2>💻 Programación y micro:bit</h2>
+
+        <p>
+            Desarrollamos habilidades para resolver problemas,
+            diseñar algoritmos y construir soluciones digitales
+            mediante la programación.
+        </p>
+
+        <ul>
+            <li>Programación por bloques.</li>
+            <li>Proyectos con micro:bit.</li>
+            <li>Diseño de videojuegos educativos.</li>
+            <li>Desarrollo de aplicaciones web.</li>
+            <li>Internet de las cosas.</li>
+        </ul>
+
+    </section>
+
+    <!-- INVESTIGACION -->
+
+    <section id="investigacion" class="detalle">
+
+        <span class="etiqueta">CIENCIA Y TERRITORIO</span>
+
+        <h2>🔬 Investigación escolar</h2>
+
+        <p>
+            Promovemos la curiosidad científica, la
+            experimentación y la construcción de conocimiento
+            situado para comprender y transformar el territorio.
+        </p>
+
+        <ul>
+            <li>Semilleros de investigación.</li>
+            <li>Ferias de ciencia y tecnología.</li>
+            <li>Investigación ambiental.</li>
+            <li>Proyectos interdisciplinarios STEM+.</li>
+            <li>Divulgación científica escolar.</li>
+        </ul>
+
+    </section>
+
+    <!-- COMUNIDAD MAKER -->
+
+    <section id="comunidad" class="comunidad">
+
+        <h2 class="titulo-seccion">
+            Comunidad Maker JOMAR
+        </h2>
+
+        <p>
+            Aprendemos juntos, compartimos conocimiento
+            y construimos soluciones colaborativas.
+        </p>
+
+        <div class="coleccion">
+
+            <article class="tarjeta">
+                <div class="icono">🚀</div>
+                <h3>Proyectos estudiantiles</h3>
+                <p>
+                    Experiencias, prototipos y soluciones
+                    desarrolladas por nuestros estudiantes.
+                </p>
+            </article>
+
+            <article class="tarjeta">
+                <div class="icono">🎓</div>
+                <h3>Formación docente</h3>
+                <p>
+                    Cursos y talleres para fortalecer las
+                    competencias tecnológicas y pedagógicas.
+                </p>
+            </article>
+
+            <article class="tarjeta">
+                <div class="icono">📷</div>
+                <h3>Galería de experiencias</h3>
+                <p>
+                    Memoria visual de nuestras actividades
+                    y procesos de innovación.
+                </p>
+            </article>
+
+            <article class="tarjeta">
+                <div class="icono">📚</div>
+                <h3>Recursos y tutoriales</h3>
+                <p>
+                    Materiales educativos, guías y recursos
+                    para aprender y crear.
+                </p>
+            </article>
+
+            <article class="tarjeta">
+                <div class="icono">🌱</div>
+                <h3>Semilleros de investigación</h3>
+                <p>
+                    Comunidades de estudiantes que exploran,
+                    investigan y transforman su entorno.
+                </p>
+            </article>
+
+            <article class="tarjeta">
+                <div class="icono">📅</div>
+                <h3>Noticias y eventos</h3>
+                <p>
+                    Encuentros, convocatorias, ferias,
+                    talleres y novedades del laboratorio.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- PIE DE PAGINA -->
+
+    <footer>
+
+        <img src="imagenes/escudo-jomar.png"
+             alt="Escudo institucional JOMAR">
+
+        <h2>Taller de Innovación JOMAR STEM+</h2>
+
+        <h3>Laboratorio de Ideas</h3>
+
+        <p>Institución Educativa José Manuel Restrepo Vélez</p>
+
+        <p>Envigado, Antioquia, Colombia</p>
+
+        <p>Imaginamos, diseñamos, construimos y transformamos.</p>
+
+        <a href="index.html">
+            ← Regresar al portal JOMAR STEM+
+        </a>
+
+        <p>© 2026 JOMAR STEM+</p>
+
+    </footer>
+
+</body>
+</html>
