@@ -1,1 +1,33 @@
-[]
+[
+  {
+    "id": "JM-001",
+    "status": "publicado",
+    "title": "JM-001 · La evolución en nuestras manos",
+    "author": "Diego Alonso Gómez González",
+    "description": "Fichas manipulativas para explorar Hardy-Weinberg y mecanismos evolutivos. Laboratorio virtual disponible; kit descargable en preparación.",
+    "category": "Recursos manipulativos",
+    "areas": [
+      "Ciencias naturales",
+      "Matemáticas",
+      "Tecnología e informática"
+    ],
+    "levels": [
+      "Secundaria",
+      "Media"
+    ],
+    "keywords": [
+      "genética",
+      "evolución",
+      "Hardy-Weinberg",
+      "alelos",
+      "impresión 3D"
+    ],
+    "license": "Por confirmar para los archivos originales",
+    "files": [
+      {
+        "label": "Explorar experiencia y laboratorio",
+        "url": "recursos/JM-001-hardy-weinberg/index.html"
+      }
+    ]
+  }
+]
