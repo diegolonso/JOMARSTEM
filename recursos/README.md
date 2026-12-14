@@ -1,0 +1,3 @@
+# Banco de Recursos Educativos JOMAR Maker
+
+Catálogo inicial vacío. Agregar solo recursos revisados y autorizados. Cada entrada de catalogo.json debe tener id, status (publicado), title, author, description, category, areas (array), levels (array), keywords (array), license y files (array de objetos label y url). Las categorías, áreas y niveles deben coincidir con recursos.js. Guardar archivos autorizados en subcarpetas por recurso; usar rutas relativas a recursos.html. No publicar datos identificables de estudiantes. Verificar enlaces, licencias, seguridad y revisión pedagógica antes de publicar.
