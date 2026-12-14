@@ -354,3 +354,13 @@ footer h2 {
         font-size: 28px;
     }
 }
+
+/* Portada editorial JOMAR STEM+ */
+.hero.hero-portada{position:relative;padding:0;overflow:hidden;background:#081e30}
+.hero-portada .portada-imagen{display:block;width:100%;height:auto;aspect-ratio:1908/824}
+.hero-portada .portada-texto{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.hero-portada .portada-acceso{position:absolute;left:4%;top:58.5%;width:21.7%;height:10%;display:block;border-radius:12px;text-decoration:none;background:transparent;transition:box-shadow .2s ease}
+.hero-portada .portada-acceso:hover{box-shadow:0 0 0 3px #5ee5cb,0 0 24px #5ee5cb88}
+.hero-portada .portada-acceso:focus-visible{outline:3px solid white;outline-offset:4px}
+.hero-portada .portada-acceso span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:700px){.hero.hero-portada{padding:0 0 24px}.hero-portada .portada-acceso{position:static;width:auto;height:auto;margin:16px 6% 0;padding:14px 18px;background:#5ee5cb;color:#081e30;text-align:center;font-weight:800;border-radius:9px}.hero-portada .portada-acceso span{position:static;width:auto;height:auto;clip-path:none}.hero-portada .portada-texto{position:static;width:auto;height:auto;margin:20px 6% 0;overflow:visible;clip-path:none;white-space:normal}.hero-portada .portada-texto h2{font-size:clamp(24px,6vw,36px);margin:8px 0}.hero-portada .portada-texto p{font-size:15px;margin:8px 0}}
