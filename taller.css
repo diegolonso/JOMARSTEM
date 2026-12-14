@@ -13,3 +13,14 @@
 .aplicacion-icono{display:block;font-size:28px;line-height:1.3}
 .aplicacion h4{font-size:17px;margin:10px 0 6px;color:#08776e}
 .aplicacion p{margin:0;font-size:15px}
+
+/* Ruta de creación tridimensional */
+#impresion3d > .texto-area{text-align:justify;hyphens:auto}
+#impresion3d > .texto-area:last-of-type{font-weight:700;color:#08776e}
+.subtitulo-area{font-size:20px;font-weight:700;color:#08776e;margin-top:4px}
+.ruta-maker{margin:32px 0;padding:24px;background:white;border:1px solid #dce5e8;border-radius:14px}
+.ruta-maker h3{margin:0 0 20px;font-size:24px}
+.ruta-pasos{list-style:none;counter-reset:paso;padding:0;margin:0;display:grid;gap:12px}
+.ruta-paso{counter-increment:paso;position:relative;padding:14px 14px 14px 66px;border-left:3px solid #5ee5cb;background:#f4f7f8;border-radius:8px}
+.ruta-paso::before{content:counter(paso,decimal-leading-zero);position:absolute;left:12px;top:14px;background:#112737;color:#5ee5cb;border-radius:8px;padding:8px;font-weight:800}
+.ruta-paso h4{margin:0;color:#08776e}.ruta-paso p{margin:4px 0 0}.ruta-cierre{font-weight:600;color:#08776e;margin-bottom:0}
