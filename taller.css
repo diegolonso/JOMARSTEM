@@ -29,3 +29,18 @@
 #robotica > .texto-area,.competir > .texto-area{text-align:justify;hyphens:auto}
 #robotica > .texto-area:last-of-type{font-weight:700;color:#08776e}
 .competir{margin:32px 0}.competir>h3,.galeria-robotica h3{font-size:24px;margin:0 0 12px}.galeria-robotica{margin:28px 0}.lema-robotica{text-align:center}.lema-robotica p{font-size:22px;font-weight:700;color:#08776e;margin:0 0 8px}
+
+/* Acceso destacado a la Academia JOMAR Maker */
+a.acceso-academia{display:flex;align-items:center;gap:18px;margin:24px 0 8px;padding:22px 24px;border:1px solid #28605f;border-radius:16px;background:linear-gradient(115deg,#112737,#19434a);color:#fff;text-decoration:none;box-shadow:0 8px 22px #11273726;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+a.acceso-academia:hover{transform:translateY(-3px);box-shadow:0 12px 26px #11273738;border-color:#5ee5cb;color:#fff;text-decoration:none}
+a.acceso-academia:focus-visible{outline:3px solid #08776e;outline-offset:4px}
+.acceso-academia-icono{display:grid;place-items:center;flex:0 0 54px;height:54px;border-radius:12px;background:#5ee5cb;color:#112737}
+.acceso-academia-icono svg{width:32px;height:32px}
+.acceso-academia-texto{display:flex;flex:1;min-width:0;flex-direction:column;gap:4px}
+.acceso-academia-etiqueta{color:#5ee5cb;font-size:11px;font-weight:800;letter-spacing:1.4px}
+.acceso-academia-titulo{color:#fff;font-size:clamp(18px,3vw,24px);font-weight:800;line-height:1.2}
+.acceso-academia-subtitulo{color:#d0e8e5;font-size:14px;line-height:1.4}
+.acceso-academia-flecha{color:#5ee5cb;font-size:30px;line-height:1;transition:transform .2s ease}
+.acceso-academia:hover .acceso-academia-flecha{transform:translateX(4px)}
+@media(max-width:480px){a.acceso-academia{padding:16px 12px;gap:10px}.acceso-academia-icono{flex-basis:40px;height:40px}.acceso-academia-icono svg{width:25px;height:25px}.acceso-academia-flecha{font-size:24px}}
+@media(prefers-reduced-motion:reduce){a.acceso-academia,.acceso-academia-flecha{transition:none}a.acceso-academia:hover,.acceso-academia:hover .acceso-academia-flecha{transform:none}}
